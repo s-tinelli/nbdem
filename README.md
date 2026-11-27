@@ -157,7 +157,7 @@ measurements, all with parameter p.
 ## Citation
 
 If you use this code, please cite *Non-Binary Detector Error Models* by S. Tinelli,
-F. Lázaro and F. García Herrero (reference to be added).
+F. Lázaro and F. García Herrero, arXiv:2611.26395.
 
 ## License
 
